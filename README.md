@@ -12,7 +12,6 @@ Instead of designing a completely new charging circuit, I upgraded the commonly 
 The result? An audible notification when the battery finishes charging!
 
 ---
-
 ## 🚀 Project Highlights
 
 - 🔔 Audible charging completion notification.
@@ -21,6 +20,10 @@ The result? An audible notification when the battery finishes charging!
 - 💰 Low-cost modification using commonly available components.
 - 🔋 Designed for single-cell lithium-ion battery charging applications.
 - 🛠️ No microcontroller or programming required.
+- 
+### Upgraded Module Picture :- 
+
+![TP4056 Circuit Connections](modified_tp4056_circuit.jpeg)
 
 ## 🧰 Components Required
 
@@ -74,8 +77,6 @@ The actual hardware modification using a BC557 transistor, 1.5kΩ resistor and 5
 ### 2. Modified TP4056 Module – Back View
 ![TP4056 Back View](modified_tp4056_back.jpeg)
 
-### 3. Hardware Connections
-![TP4056 Circuit Connections](modified_tp4056_circuit.jpeg)
 
 ### 4. Circuit Diagram
 ![TP4056 Circuit Diagram](tp4056_circuit_diagram.jpeg)
