@@ -66,12 +66,19 @@ Produces an audible notification when charging is completed.
 ### Modified TP4056 Module
 
 The actual hardware modification using a BC557 transistor, 1.5kΩ resistor and 5V buzzer.
+## 📸 Project Gallery
 
-![Modified TP4056 - Front View](Images/modified_tp4056_front.jpg)
+### 1. Modified TP4056 Module – Front View
+![TP4056 Front View](modified_tp4056_front.jpeg)
 
-![Modified TP4056 - Circuit View](Images/modified_tp4056_circuit.jpg)
-![Modified TP4056 - Back View](Images/modified_tp4056_back.jpg)
-![Modified TP4056 - Circuit Diagram ](Images/tp4056_circuit_diagram.jpg)
+### 2. Modified TP4056 Module – Back View
+![TP4056 Back View](modified_tp4056_back.jpeg)
+
+### 3. Hardware Connections
+![TP4056 Circuit Connections](modified_tp4056_circuit.jpeg)
+
+### 4. Circuit Diagram
+![TP4056 Circuit Diagram](tp4056_circuit_diagram.jpeg)
  
 ## 🎥 Build Tutorial
 
