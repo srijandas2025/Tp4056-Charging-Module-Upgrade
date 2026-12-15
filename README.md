@@ -1,3 +1,7 @@
+
+
+
+
 # 🔋 TP4056 Smart Charging Alert
 ### Never Forget to Unplug Your Charger Again! 🔔
 
@@ -25,6 +29,7 @@ The result? An audible notification when the battery finishes charging!
 
 ![TP4056 Circuit Connections](modified_tp4056_circuit.jpeg)
 
+https://github.com/user-attachments/assets/739066fc-d621-4954-8c43-53f8cd83c54b
 ## 🧰 Components Required
 
 | Component | Quantity |
