@@ -72,7 +72,7 @@ The actual hardware modification using a BC557 transistor, 1.5kΩ resistor and 5
 ![Modified TP4056 - Circuit View](Images/modified_tp4056_circuit.jpg)
 ![Modified TP4056 - Back View](Images/modified_tp4056_back.jpg)
 ![Modified TP4056 - Circuit Diagram ](Images/tp4056_circuit_diagram.jpg)
-
+ 
 ## 🎥 Build Tutorial
 
 Want to build this modification yourself?
